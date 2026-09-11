@@ -14,4 +14,4 @@ Abra o arquivo `index.html` no navegador.
 
 ## Autor
 Felipe Cauã Evaristo  
-Estudante de Análise e Desenvolvimento de Sistemas - Univali
+
